@@ -1,0 +1,62 @@
+
+.navbar .navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #f0a500 !important;
+}
+
+
+.navbar .dropdown-menu {
+  background-color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 0.3rem 0;
+}
+
+.navbar .dropdown-item {
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #1a1a1a;
+  color: #f0a500;
+}
+
+
+.navbar .btn-outline-danger {
+  border-color: #fff;
+  color: #fff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn-outline-danger:hover {
+  background-color: #f0a500;
+  border-color: #f0a500;
+  color: #000;
+}
+
+
+.navbar-toggler {
+  border-color: #fff;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.username-text {
+  color: #fff;
+  font-weight: 500;
+}

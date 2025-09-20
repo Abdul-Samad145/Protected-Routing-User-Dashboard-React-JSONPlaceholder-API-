@@ -1,0 +1,104 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.welcome h2 {
+  text-align: center;
+  margin: 20px 0;
+  color: #1f2937;
+}
+
+.homeContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  padding: 30px;
+}
+
+.userCard {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.userCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.userName {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 10px 0;
+  color: #111827;
+}
+
+.userUsername,
+.userEmail,
+.userCity,
+.userPhone,
+.userCompany {
+  font-size: 14px;
+  margin: 4px 0;
+  color: #4b5563;
+}
+
+.userEmail {
+  word-break: break-all;
+}
+
+.userCard p {
+  line-height: 1.4;
+}
+
+
+
+@media (max-width: 992px) {
+  .homeContainer {
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .userCard {
+    width: 45%;
+    padding: 18px;
+  }
+
+  .userName {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .homeContainer {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .userCard {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .userName {
+    font-size: 16px;
+  }
+
+  .userUsername,
+  .userEmail,
+  .userCity,
+  .userPhone,
+  .userCompany {
+    font-size: 13px;
+  }
+}

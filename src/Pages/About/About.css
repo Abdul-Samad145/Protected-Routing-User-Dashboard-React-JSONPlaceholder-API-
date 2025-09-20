@@ -1,0 +1,19 @@
+.about-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.about-container h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.about-container p {
+  font-size: 16px;
+  color: #555;
+}
